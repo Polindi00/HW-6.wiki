@@ -8,7 +8,7 @@
     </title>
 </head>
 <body>
-    <img src="/images/border_collie_in_field_480x480.webp" alt="Відносний щлях">
+    <img src="/images/border_collie_in_field_480x480.webp" alt="Відносний iлях">
     <div>
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQThqp1wRStRYjck2oceFipgKBzwml8NwAHZA&s" alt="Абсолютний шлях">
      <h1>Це моя домашня тваринка.</h1> 
